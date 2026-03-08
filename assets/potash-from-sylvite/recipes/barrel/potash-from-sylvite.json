@@ -1,0 +1,9 @@
+{
+  "code": "potash-from-sylvite",
+  "sealHours": 24,
+  "ingredients": [
+	{ "type": "item", "code": "game:waterportion", "litres": 2 },
+    { "type": "item", "code": "game:powder-sylvite", "quantity": 2 }
+  ],
+  "output": { "type": "item", "code": "game:potash", "quantity": 2 }
+}

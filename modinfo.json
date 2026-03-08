@@ -1,0 +1,8 @@
+{
+  "type": "content",
+  "modid": "potash-from-sylvite",
+  "name": "Potash from Sylvite",
+  "description": "Adds a barrel recipe to produce potash using water and pulverized sylvite.",
+  "version": "1.0.0",
+  "authors": ["Flow86"]
+}
